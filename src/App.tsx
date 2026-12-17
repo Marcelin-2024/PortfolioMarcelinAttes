@@ -21,6 +21,7 @@ import { Footer } from './components/Footer';
 import { ServiceDetailModal } from './components/ServiceDetailModal';
 import { CaseStudyModal } from './components/CaseStudyModal';
 import { BookingModal } from './components/BookingModal';
+import { useTheme } from './hooks/useTheme';
 
 const STORAGE_KEY = 'marcelin_attes_bookings_v1';
 
@@ -68,8 +69,10 @@ function downloadCalendarIcs(booking: SavedBooking) {
 }
 
 export default function App() {
+  const { theme, toggleTheme } = useTheme();
   const [selectedAudience, setSelectedAudience] =
     useState<AudienceProfile>('b2b');
+  const [hasSelectedNeed, setHasSelectedNeed] = useState(false);
   const [activeService, setActiveService] = useState<ServiceItem | null>(null);
   const [showAllServicesCatalog, setShowAllServicesCatalog] = useState(false);
   const [activeCaseStudy, setActiveCaseStudy] = useState<CaseStudyItem | null>(
@@ -116,10 +119,15 @@ export default function App() {
   const latestBooking = bookings[0] ?? null;
 
   return (
-    <div className="min-h-screen flex flex-col bg-light-surface text-light-on-surface font-body">
-      <Header onOpenBooking={handleOpenBooking} />
+    <div className="relative min-h-screen flex flex-col bg-light-surface text-light-on-surface font-body transition-colors duration-200">
+      <Header
+        onOpenBooking={handleOpenBooking}
+        theme={theme}
+        onToggleTheme={toggleTheme}
+        showFormation={!hasSelectedNeed}
+      />
 
-      <main id="accueil" className="flex-1">
+      <main className="flex-1">
         <HeroSection
           selectedAudience={selectedAudience}
           onSelectAudience={setSelectedAudience}
@@ -133,7 +141,11 @@ export default function App() {
 
         <AudienceSection
           selectedAudience={selectedAudience}
-          onSelectAudience={setSelectedAudience}
+          onSelectAudience={(profile) => {
+            setSelectedAudience(profile);
+            setHasSelectedNeed(true);
+          }}
+          onValidateNeed={() => setHasSelectedNeed(true)}
           onOpenBooking={handleOpenBooking}
         />
 

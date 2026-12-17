@@ -9,7 +9,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenBooking }) => {
   return (
     <footer
       id="contact"
-      className="bg-light-surface-container border-t border-light-outline-variant py-section-sm"
+      className="lg-footer backdrop-blur-md py-section-sm"
     >
       <div className="max-w-7xl mx-auto px-page-margin md:px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-lg md:gap-gutter-xl">
         <div className="md:col-span-5 flex flex-col gap-gutter-sm">
@@ -119,7 +119,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenBooking }) => {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-page-margin md:px-gutter-xl mt-gutter-lg md:mt-gutter-xl pt-gutter-md border-t border-light-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
+      <div className="max-w-7xl mx-auto px-page-margin md:px-gutter-xl mt-gutter-lg md:mt-gutter-xl pt-gutter-md border-t lg-divider flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
         <span className="font-label text-label-md text-light-on-surface-variant">
           © 2026 Marcelin Attes · Tous droits réservés
         </span>

@@ -6,6 +6,11 @@ import {
   SERVICES,
   ServiceItem,
 } from '../data/content';
+import {
+  LiquidGlassSurface,
+  MagneticButton,
+  RevealOnScroll,
+} from './LiquidGlass';
 
 interface ServicesSectionProps {
   selectedAudience: AudienceProfile;
@@ -25,7 +30,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
       id="services"
       className="max-w-7xl mx-auto px-page-margin md:px-gutter-xl py-section-sm lg:py-section-lg flex flex-col gap-gutter-lg lg:gap-gutter-xl"
     >
-      <div className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-lg">
+      <RevealOnScroll className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b lg-divider pb-gutter-lg">
         <div className="flex flex-col gap-gutter-xs">
           <span className="font-body text-[11px] font-semibold uppercase tracking-[0.2em] text-light-tertiary">
             Offres commerciales ·{' '}
@@ -46,71 +51,85 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
           <span>Voir toutes les fiches services</span>
           <ArrowRight className="w-4 h-4" aria-hidden="true" />
         </button>
-      </div>
+      </RevealOnScroll>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md lg:gap-gutter-lg items-stretch">
-        {SERVICES.map((service) => (
-          <article
+        {SERVICES.map((service, index) => (
+          <RevealOnScroll
             key={service.id}
-            id={service.anchorId}
-            className="h-full bg-light-surface-container-lowest border border-black/8 rounded-2xl p-gutter-md md:p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-light-primary/60 transition-colors duration-150 shadow-xs"
+            delayMs={index * 60}
+            className="h-full"
           >
-            <div className="flex flex-col gap-gutter-sm">
-              <span className="font-label text-label-md text-light-tertiary">
-                {service.number}. {service.category}
-              </span>
-              <h3 className="font-title text-title-md text-light-on-surface">
-                {service.title}
-              </h3>
-              <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty">
-                {service.shortDescription}
-              </p>
-            </div>
+            <LiquidGlassSurface
+              as="article"
+              id={service.anchorId}
+              variant="interactive"
+              specular={true}
+              className="h-full rounded-2xl p-gutter-md md:p-gutter-lg flex flex-col justify-between gap-gutter-md group"
+            >
+              <div className="relative z-10 flex flex-col gap-gutter-sm">
+                <span className="font-label text-label-md text-light-tertiary">
+                  {service.number}. {service.category}
+                </span>
+                <h3 className="font-title text-title-md text-light-on-surface">
+                  {service.title}
+                </h3>
+                <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty">
+                  {service.shortDescription}
+                </p>
+              </div>
 
-            <div className="pt-gutter-sm border-t border-light-outline-variant/80 flex items-center justify-between gap-2">
-              <span className="font-label text-label-md text-light-on-surface-variant truncate">
-                {service.deliverableLabel}
-              </span>
-              <button
-                type="button"
-                onClick={() => onSelectService(service)}
-                aria-label={`Voir la fiche détaillée : ${service.title}`}
-                className="w-8 h-8 rounded-full bg-light-surface-container-low hover:bg-light-primary hover:text-light-on-primary text-light-primary inline-flex items-center justify-center shrink-0 transition-colors duration-150 cursor-pointer"
-              >
-                <ArrowRight className="w-4 h-4" aria-hidden="true" />
-              </button>
-            </div>
-          </article>
+              <div className="relative z-10 pt-gutter-sm border-t lg-divider flex items-center justify-between gap-2">
+                <span className="font-label text-label-md text-light-on-surface-variant truncate">
+                  {service.deliverableLabel}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => onSelectService(service)}
+                  aria-label={`Voir la fiche détaillée : ${service.title}`}
+                  className="w-9 h-9 rounded-full lg-clear text-light-primary group-hover:bg-light-primary group-hover:text-light-on-primary inline-flex items-center justify-center shrink-0 transition-all duration-200 cursor-pointer active:scale-95"
+                >
+                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                </button>
+              </div>
+            </LiquidGlassSurface>
+          </RevealOnScroll>
         ))}
 
-        {/* 6th Grid Card: Specific Need CTA */}
-        <div className="h-full bg-light-primary text-light-on-primary rounded-2xl p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-xs">
-          <div className="flex flex-col gap-gutter-sm">
-            <span className="font-body text-[11px] font-semibold uppercase tracking-[0.2em] text-light-on-primary-container">
-              Besoin spécifique ?
-            </span>
-            <h3 className="font-headline text-headline-md text-light-on-primary text-balance">
-              Construisons la réponse adaptée à votre contexte.
-            </h3>
-            <p className="font-body text-body-sm text-light-on-primary-container text-pretty">
-              {selectedAudience === 'b2b'
-                ? 'Audit sur site ou à distance, cadrage de plateforme métier et formation intra-entreprise.'
-                : 'Cadrage de MVP, apprentissage accéléré et mentorat individuel orienté résultats.'}
-            </p>
-          </div>
-          <button
-            type="button"
-            onClick={() =>
-              onOpenBooking(selectedAudience === 'b2b' ? 'cadrage' : 'mentorat')
-            }
-            className="inline-flex items-center justify-between gap-3 bg-light-surface-container-lowest text-light-primary font-body text-xs font-semibold pl-5 pr-2 py-2 rounded-full hover:bg-light-surface-container-low focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary transition-colors duration-150 whitespace-nowrap cursor-pointer"
+        {/* 6th Grid Card: Clear Dark Liquid Glass CTA */}
+        <RevealOnScroll delayMs={300} className="h-full">
+          <LiquidGlassSurface
+            variant="clear-dark"
+            specular={true}
+            className="h-full text-[var(--lg-on-dark-surface)] rounded-2xl p-gutter-lg flex flex-col justify-between gap-gutter-md"
           >
-            <span>Discuter d’un projet</span>
-            <span className="w-7 h-7 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center shrink-0">
-              <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-            </span>
-          </button>
-        </div>
+            <div className="relative z-10 flex flex-col gap-gutter-sm">
+              <span className="font-body text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--lg-on-dark-surface-muted)]">
+                Besoin spécifique ?
+              </span>
+              <h3 className="font-headline text-headline-md text-[var(--lg-on-dark-surface)] text-balance">
+                Construisons la réponse adaptée à votre contexte.
+              </h3>
+              <p className="font-body text-body-sm text-[var(--lg-on-dark-surface-muted)] text-pretty">
+                {selectedAudience === 'b2b'
+                  ? 'Audit sur site ou à distance, cadrage de plateforme métier et formation intra-entreprise.'
+                  : 'Cadrage de MVP, apprentissage accéléré et mentorat individuel orienté résultats.'}
+              </p>
+            </div>
+            <MagneticButton
+              type="button"
+              onClick={() =>
+                onOpenBooking(selectedAudience === 'b2b' ? 'cadrage' : 'mentorat')
+              }
+              className="relative z-10 inline-flex items-center justify-between gap-3 lg-dark-cta-btn font-body text-xs font-semibold pl-5 pr-2 py-2 rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white whitespace-nowrap cursor-pointer shadow-sm"
+            >
+              <span>Discuter d’un projet</span>
+              <span className="w-7 h-7 rounded-full bg-[#13262F] text-white inline-flex items-center justify-center shrink-0">
+                <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+              </span>
+            </MagneticButton>
+          </LiquidGlassSurface>
+        </RevealOnScroll>
       </div>
     </section>
   );
