@@ -1,0 +1,370 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marcelin Attes — Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9239b220f0982707===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#032521',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B3B36',
+        'light-on-primary-container': '#D5F8F0',
+        'light-secondary': '#54615E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D5E3DF',
+        'light-on-secondary-container': '#121E1C',
+        'light-tertiary': '#7B564A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE8',
+        'light-on-tertiary-container': '#341910',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F8',
+        'light-on-background': '#1A1C1B',
+        'light-surface': '#FAF9F8',
+        'light-surface-dim': '#DADAD9',
+        'light-surface-bright': '#FAF9F8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F2',
+        'light-surface-container': '#EEEEEC',
+        'light-surface-container-high': '#E8E8E7',
+        'light-surface-container-highest': '#E3E2E1',
+        'light-on-surface': '#1A1C1B',
+        'light-surface-variant': '#DDE4E1',
+        'light-on-surface-variant': '#414846',
+        'light-outline': '#717976',
+        'light-outline-variant': '#C1C8C5',
+        'light-inverse-surface': '#2F3130',
+        'light-inverse-on-surface': '#F1F1EF',
+        'light-inverse-primary': '#ABCEC6',
+        'dark-primary': '#ABCEC6',
+        'dark-on-primary': '#153631',
+        'dark-primary-container': '#1B3B36',
+        'dark-on-primary-container': '#D5F8F0',
+        'dark-secondary': '#BCC9C6',
+        'dark-on-secondary': '#273330',
+        'dark-secondary-container': '#424E4B',
+        'dark-on-secondary-container': '#E6F4F0',
+        'dark-tertiary': '#ECBCAD',
+        'dark-on-tertiary': '#47291F',
+        'dark-tertiary-container': '#4D2E24',
+        'dark-on-tertiary-container': '#FFEDE8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121413',
+        'dark-on-background': '#E3E2E1',
+        'dark-surface': '#121413',
+        'dark-surface-dim': '#121413',
+        'dark-surface-bright': '#383939',
+        'dark-surface-container-lowest': '#0D0F0E',
+        'dark-surface-container-low': '#1A1C1B',
+        'dark-surface-container': '#1E201F',
+        'dark-surface-container-high': '#292A2A',
+        'dark-surface-container-highest': '#333534',
+        'dark-on-surface': '#E3E2E1',
+        'dark-surface-variant': '#414846',
+        'dark-on-surface-variant': '#C1C8C5',
+        'dark-outline': '#8B9290',
+        'dark-outline-variant': '#414846',
+        'dark-inverse-surface': '#E3E2E1',
+        'dark-inverse-on-surface': '#2F3130',
+        'dark-inverse-primary': '#44645F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Source Code Pro"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Header Mobile -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#accueil" class="flex flex-col">
+          <span class="font-display text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Marcelin Attes</span>
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Consulting · Product · Tech</span>
+        </a>
+
+        <!-- COMPONENT: button-icon -->
+        <button type="button" onclick="toggleMobileMenu()" aria-expanded="false" aria-controls="mobile-nav" aria-label="Ouvrir le menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center p-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <nav id="mobile-nav" hidden aria-label="Navigation mobile" class="border-t border-light-outline-variant bg-light-surface-container-low px-page-margin py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="#services" class="font-body text-label-lg text-light-on-surface py-gutter-xs" data-design-text-token="label-lg">Services</a>
+        <a href="#realisations" class="font-body text-label-lg text-light-on-surface py-gutter-xs" data-design-text-token="label-lg">Réalisations</a>
+        <a href="#formation" class="font-body text-label-lg text-light-on-surface py-gutter-xs" data-design-text-token="label-lg">Formation</a>
+        <a href="#apropos" class="font-body text-label-lg text-light-on-surface py-gutter-xs" data-design-text-token="label-lg">À propos</a>
+        <a href="#contact" class="font-body text-label-lg text-light-on-surface py-gutter-xs" data-design-text-token="label-lg">Contact</a>
+      </nav>
+    </header>
+
+    <main id="accueil" class="flex-1">
+
+      <!-- Hero Mobile -->
+      <section class="px-page-margin py-section-sm flex flex-col gap-gutter-lg">
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: badge-dot -->
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Disponible" class="inline-block w-2.5 h-2.5 rounded-full bg-light-primary"></span>
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Côte d’Ivoire · B2B &amp; B2C</span>
+        </div>
+
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface text-balance">Transformation numérique, produits digitaux et formation.</h1>
+
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">J’accompagne les entreprises, les organisations et les entrepreneurs dans la conception de produits digitaux, la transformation numérique et le développement des compétences technologiques.</p>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="#rendez-vous" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary font-body text-label-lg px-gutter-lg py-gutter-md rounded hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-lg">Prendre rendez-vous</span>
+          </a>
+
+          <!-- COMPONENT: button-secondary -->
+          <a href="#services" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-surface-container-lowest text-light-primary border border-light-outline font-body text-label-lg px-gutter-lg py-gutter-md rounded hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Découvrir mes services</span>
+          </a>
+        </div>
+
+        <figure class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-xs">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAG-PJZV09Cc6UqKPfRBtHLoWlLJiB4uOJoA3SRgdSZeyTSj2Yw0BGsrFuHgCbvl4mbenmne609UfHzZ3Xxw5kU608vHTv5e36dYihJGLtt_A_jD12A-Q3YdM_lUoKnOrVe-TKweYyNiluVvMXqRvhOW3UzBoFETL_Z99aaaQrGqciRXhc9MuwyAiQFeeLBtnjXK_MCgh_07cuso4q3aUnVfHLAiHZXKaGtBJDkyjw-QX0gpq2DLnU7WvTUQPxmWQ" alt="Espace de travail éditorial de conception produit" class="w-full h-56 object-cover rounded" data-stitch-original-src="4d2d1d01e893aaca===../../images/hero_consulting_desk.jpg">
+        </figure>
+      </section>
+
+      <!-- Double accès B2B / B2C -->
+      <section class="bg-light-surface-container-low border-y border-light-outline-variant px-page-margin py-section-sm flex flex-col gap-gutter-md">
+        <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Votre profil</span>
+        <h2 class="font-headline text-headline-lg-mobile text-light-on-surface text-balance" data-design-text-token="headline-lg-mobile">Quel est votre besoin ?</h2>
+
+        <div class="flex flex-col gap-gutter-md">
+          <!-- COMPONENT: card-interactive -->
+          <a href="#services" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border-2 border-light-primary rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Organisations · B2B</span>
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">business_center</span>
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Je représente une organisation</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Consulting, solutions digitales, UX/UI et formation d’équipes.</p>
+          </a>
+
+          <!-- COMPONENT: card-interactive-2 -->
+          <a href="#services" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Particuliers · B2C</span>
+              <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">person</span>
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Je suis entrepreneur ou particulier</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Conception de MVP, formation tech et mentorat individuel.</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- Cinq catégories de services -->
+      <section id="services" class="px-page-margin py-section-sm flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Offres commerciales</span>
+          <h2 class="font-headline text-display-md-mobile text-light-on-surface text-balance" data-design-text-token="display-md-mobile">Cinq domaines d’intervention</h2>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-tertiary" data-design-text-token="label-md">01 · Stratégie</span>
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Consulting et conseil numérique</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Diagnostic numérique, cadrage de projets et transformation digitale.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-tertiary" data-design-text-token="label-md">02 · Design</span>
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Product Design et UX/UI</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Recherche utilisateur, wireframes, prototypage et audit UX/UI.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-tertiary" data-design-text-token="label-md">03 · Ingénierie</span>
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Conception &amp; développement</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Applications Android &amp; web, Firebase, Supabase et intégration IA.</p>
+          </article>
+
+          <article id="formation" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-tertiary" data-design-text-token="label-md">04 · Pédagogie</span>
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Formation professionnelle</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Android, web, UX/UI, conception produit et initiation aux outils d’IA.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-tertiary" data-design-text-token="label-md">05 · Accompagnement</span>
+            <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Mentorat et suivi individuel</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Porteurs de projets, mentorat technique et jeunes développeurs.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Réalisations -->
+      <section id="realisations" class="bg-light-surface-container-low border-y border-light-outline-variant px-page-margin py-section-sm flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Réalisations</span>
+          <h2 class="font-headline text-display-md-mobile text-light-on-surface text-balance" data-design-text-token="display-md-mobile">Études de cas sélectionnées</h2>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Gouasso / DJYM</h3>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">[À confirmer]</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Solution numérique de soutien scolaire et d’accompagnement à domicile.</p>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">CvMentor AI</h3>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md" data-design-text-token="label-md">[À confirmer]</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-balance" data-design-text-token="body-sm">Solution d’IA pour la création et l’amélioration de CV.</p>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Missa Paro</h3>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-md" data-design-text-token="label-md">[À confirmer]</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Plateforme numérique destinée aux paroisses et aux fidèles.</p>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Yereci</h3>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-md" data-design-text-token="label-md">[À confirmer]</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">[Placeholder : informations projet à compléter.]</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Certifications & Méthodologie -->
+      <section id="apropos" class="px-page-margin py-section-sm flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Expertise &amp; Méthode</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Certifications &amp; démarche</h2>
+        </div>
+
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Certifications professionnelles</h3>
+          <p class="font-label text-label-md text-light-tertiary" data-design-text-token="label-md">[Placeholder : intitulés exacts des certifications obtenues]</p>
+        </div>
+
+        <div class="bg-light-primary text-light-on-primary rounded-md p-gutter-lg flex flex-col gap-gutter-md" id="rendez-vous">
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-primary" data-design-text-token="headline-lg-mobile">Prêt à lancer votre projet ?</h2>
+          <p class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Consultation initiale, cadrage, formation ou mentorat — réservez un créneau directement.</p>
+          <a href="#contact" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-surface-container-lowest text-light-primary font-body text-label-lg px-gutter-md py-gutter-sm rounded">
+            <span class="material-symbols-outlined" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="label-lg">Prendre rendez-vous</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer Mobile -->
+    <footer id="contact" class="bg-light-surface-container border-t border-light-outline-variant px-page-margin py-section-sm flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-display text-headline-md text-light-on-surface" data-design-text-token="headline-md">Marcelin Attes</span>
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Consultant en transformation numérique, Product Builder &amp; Formateur Tech — Côte d’Ivoire.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-light-on-surface uppercase" data-design-text-token="label-md">Contact</span>
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Email : [email@marcelin-attes.com]</span>
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">WhatsApp : [+225 XX XX XX XX XX]</span>
+      </div>
+      <span class="font-label text-label-md text-light-on-surface-variant pt-gutter-md border-t border-light-outline-variant" data-design-text-token="label-md">© 2026 Marcelin Attes</span>
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleMobileMenu() {
+      var nav = document.getElementById('mobile-nav');
+      var btn = document.querySelector('[aria-controls="mobile-nav"]');
+      var isHidden = nav.hasAttribute('hidden');
+      if (isHidden) {
+        nav.removeAttribute('hidden');
+        btn.setAttribute('aria-expanded', 'true');
+      } else {
+        nav.setAttribute('hidden', '');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    }
+  </script>
+
+
+</body></html>
