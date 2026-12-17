@@ -57,6 +57,17 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
         </div>
 
         <div className="p-6 flex flex-col gap-6">
+          {study.mockupImage && (
+            <figure className="rounded-xl overflow-hidden border border-black/8 bg-light-surface-container-low">
+              <img
+                src={study.mockupImage}
+                alt={study.mockupAlt ?? `Maquette ${study.title}`}
+                referrerPolicy="no-referrer"
+                className="w-full max-h-80 object-cover object-center"
+              />
+            </figure>
+          )}
+
           <p className="font-body text-body-lg text-light-on-surface text-pretty">
             {study.summary}
           </p>

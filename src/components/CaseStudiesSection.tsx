@@ -85,6 +85,17 @@ export const CaseStudiesSection: React.FC<CaseStudiesSectionProps> = ({
                   {study.title}
                 </h3>
 
+                {study.mockupImage && (
+                  <div className="rounded-xl overflow-hidden border border-black/6 bg-light-surface-container-low">
+                    <img
+                      src={study.mockupImage}
+                      alt={study.mockupAlt ?? `Maquette ${study.title}`}
+                      referrerPolicy="no-referrer"
+                      className="w-full h-44 object-cover object-center"
+                    />
+                  </div>
+                )}
+
                 <p className="font-body text-body-sm md:text-body-md text-light-on-surface-variant text-pretty">
                   {study.summary}
                 </p>

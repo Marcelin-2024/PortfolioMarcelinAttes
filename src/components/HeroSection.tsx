@@ -29,7 +29,7 @@ interface HeroSectionProps {
 const HERO_BACKDROP_SRC =
   '/src/assets/images/hero_architectural_studio_1797518669598.jpg';
 const FEATURED_CASE_IMG =
-  '/src/assets/images/case_study_editorial_1797517836294.jpg';
+  '/assets/aistudio/1792699679337_8d80072b.jfif';
 const METHOD_CARD_IMG =
   '/src/assets/images/hero_consulting_desk_1797517834548.jpg';
 
@@ -256,10 +256,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           <div className="lg:col-span-4 bg-light-surface-container-lowest border border-black/6 rounded-2xl p-3.5 flex flex-col justify-between gap-3 shadow-xs">
             <div className="relative h-32 rounded-xl overflow-hidden bg-light-surface-container">
               <img
-                src={FEATURED_CASE_IMG}
-                alt="Aperçu de la réalisation Gouasso / DJYM"
+                src={featuredStudy.mockupImage ?? FEATURED_CASE_IMG}
+                alt={featuredStudy.mockupAlt ?? 'Aperçu de la réalisation Gouasso'}
                 referrerPolicy="no-referrer"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-center"
               />
               <div
                 aria-hidden="true"

@@ -35,6 +35,8 @@ export interface CaseStudyItem {
   solution: string;
   architecture: string[];
   outcomes: string[];
+  mockupImage?: string;
+  mockupAlt?: string;
 }
 
 export interface MethodologyStep {
@@ -219,14 +221,16 @@ export const SERVICES: ServiceItem[] = [
 
 export const CASE_STUDIES: CaseStudyItem[] = [
   {
-    id: 'gouasso-djym',
-    title: 'Gouasso / DJYM',
+    id: 'gouasso',
+    title: 'Gouasso',
     domain: 'Éducation & Services',
     status: 'Opérationnel',
     statusTone: 'primary',
     summary:
-      'Solution numérique dédiée au soutien scolaire et à l’accompagnement à domicile, structurant la mise en relation et le suivi pédagogique.',
-    tags: 'UX/UI · Architecture · Produit',
+      'Soutien scolaire et suivi pédagogique structuré. Solution numérique dédiée à la mise en relation avec les meilleurs encadreurs et au suivi des cours à domicile.',
+    tags: 'Android · iOS · UX/UI · Produit',
+    mockupImage: '/assets/aistudio/1792699679337_8d80072b.jfif',
+    mockupAlt: 'Maquette mobile Android et iOS de l’application Gouasso — Espace Encadreur',
     context:
       'En Côte d’Ivoire, les familles peinent à identifier des répétiteurs qualifiés et à suivre régulièrement la progression scolaire à domicile.',
     challenge:
@@ -410,9 +414,9 @@ export const BOOKING_MOTIFS: BookingMotif[] = [
 export const TIME_SLOTS = ['09:00', '10:30', '14:00', '16:00'] as const;
 
 export const CONTACT_INFO = {
-  email: 'contact@marcelin-attes.com',
-  whatsappDisplay: '+225 07 00 00 00 00',
-  whatsappHref: 'https://wa.me/2250700000000',
+  email: 'attesmarco@gmail.com',
+  whatsappDisplay: '+225 0160506559',
+  whatsappHref: 'https://wa.me/225016050659',
   linkedinHref: 'https://www.linkedin.com',
   githubHref: 'https://github.com',
   location: 'Abidjan, Côte d’Ivoire',
